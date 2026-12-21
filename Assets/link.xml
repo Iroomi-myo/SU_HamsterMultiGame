@@ -1,0 +1,7 @@
+<linker>
+  <assembly fullname="Assembly-CSharp">
+    <!-- 판 상태 코덱(SimStateCodec)이 리플렉션으로 필드를 읽고 쓴다 -->
+    <type fullname="Assets.Scripts.GameState" preserve="fields" />
+    <type fullname="Assets.Scripts.Sim*" preserve="fields" />
+  </assembly>
+</linker>
