@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9b6f0b012a7858661098d8abaf7f3da0, type: 3}
+  m_Name: PSX_Warehouse
+  m_EditorClassIdentifier: RetroPSX.Runtime::RetroPSX.RetroPSXPipelineProfile
+  enabled: 1
+  sceneViewPreview: 0
+  raster: {fileID: 11400000, guid: e6a68b5a48bd9de468fecda22f3a4be3, type: 2}
+  geometry: {fileID: 11400000, guid: 9df7f7a72fc78ba4bb1e03baffa395d1, type: 2}
+  color: {fileID: 11400000, guid: 04f5aa64e6b256f41afc2ef7212009c9, type: 2}
+  lighting: {fileID: 11400000, guid: c0bef68edc92c7149bee02fe0dc27949, type: 2}
+  fog: {fileID: 11400000, guid: 471b95f87d235df468a6c790de933333, type: 2}
+  volumetrics: {fileID: 11400000, guid: 01b28342217d8e74bb437404f6eeb462, type: 2}
+  display: {fileID: 11400000, guid: 92c70792bc9117842b09b3ff943bdf43, type: 2}
+  debug: {fileID: 11400000, guid: 6019806176cc92041bff6f4cfa1c6bbb, type: 2}
+  ui: {fileID: 11400000, guid: 6ef6c312460181943b7926dde983bc6d, type: 2}

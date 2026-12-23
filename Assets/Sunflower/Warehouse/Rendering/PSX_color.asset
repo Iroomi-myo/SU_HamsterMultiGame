@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 19877aaf7ab7f60017377f91ae049ef2, type: 3}
+  m_Name: PSX_color
+  m_EditorClassIdentifier: RetroPSX.Runtime::RetroPSX.RetroColorProfile
+  mode: 0
+  customBits: {x: 5, y: 5, z: 5}
+  materialDither: 0
+  materialDitherStrength: 1
+  quantizeFinalImage: 0
+  finalImageDither: 0
+  finalImageDitherStrength: 0.5
+  customPattern: {fileID: 0}
+  blueNoise: {fileID: 0}
+  posterizeMode: 1
+  posterizeLevels: 19
+  posterizeStrength: 0.38
+  posterizeDither: 3
+  posterizeDitherStrength: 0.4
+  paletteEnabled: 0
+  palette: {fileID: 0}
+  paletteStrength: 1
+  paletteDither: 0
+  paletteDitherStrength: 1

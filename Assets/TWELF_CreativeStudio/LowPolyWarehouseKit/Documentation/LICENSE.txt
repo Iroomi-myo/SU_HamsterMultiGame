@@ -1,0 +1,19 @@
+Low Poly Warehouse Kit - License (itch.io and direct sales)
+Copyright (c) 2026 TWELF Creative Studio
+
+You MAY:
+  - Use these assets in unlimited personal and commercial projects (games, apps,
+    videos, prototypes, game jams), on any platform.
+  - Modify the assets as much as you like.
+  - Use them in projects made by your team or for your clients.
+  Credit is appreciated but not required.
+
+You may NOT:
+  - Resell, share or redistribute the assets, modified or not, as assets
+    (for example in other asset packs, marketplaces, model libraries or templates).
+  - Claim the assets as your own original work.
+  - Use the assets to create NFTs, or include them in datasets to train AI models.
+
+Purchases on the Unity Asset Store are covered by the standard Unity Asset Store EULA instead.
+
+The assets are provided "as is", without warranty of any kind.

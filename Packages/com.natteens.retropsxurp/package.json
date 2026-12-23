@@ -1,0 +1,23 @@
+{
+  "name": "com.natteens.retropsxurp",
+  "version": "1.2.1",
+  "displayName": "RetroPSX-URP",
+  "description": "A modular, RenderGraph-first PSX-style rendering toolkit for Unity 6 URP.",
+  "keywords": [
+    "Unity",
+    "GameDev",
+    "RetroPSX-URP"
+  ],
+  "author": {
+    "name": "Natteens",
+    "email": "natteens.social@gmail.com",
+    "url": "https://github.com/Natteens"
+  },
+  "unity": "6000.0",
+  "dependencies": {
+    "com.unity.render-pipelines.universal": "17.0.3"
+  },
+  "documentationUrl": "https://github.com/Natteens/retropsx-urp",
+  "changelogUrl": "https://github.com/Natteens/retropsx-urp/blob/main/CHANGELOG.md",
+  "licensesUrl": "https://github.com/Natteens/retropsx-urp/blob/main/LICENSE.md"
+}
